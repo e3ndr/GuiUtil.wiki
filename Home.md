@@ -2,12 +2,12 @@ How to use:
 ```java
 GuiItemStack button = new ClickableItemStack(XMaterial.OAK_BUTTON, "Test", 1, new ClickListener() {
     @Override
-    public void onClick(InventoryClickEvent arg0) {
+    public void onClick(InventoryClickEvent e) {
         System.out.println("Hello world!");
     }
 }, "Clicking this button is dangerous!");
 
-Window window = new Window("Example Inv", 9, yourPlugin, clinky);
+Window window = new Window("Example Inv", 9, yourPlugin, button);
 
 window.open(player, new WindowListener() {
     @Override
